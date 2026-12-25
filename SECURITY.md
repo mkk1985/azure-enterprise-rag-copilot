@@ -1,0 +1,2 @@
+# Security
+This is an independent, synthetic-data portfolio prototype. Do not add employer code, confidential data, actual account identifiers, passwords, or private keys. Use read-only, least-privilege identities in a sandbox; never publish live tokens or diagnostic bodies. Report issues privately through a repository owner's contact channel. Enable GitHub secret scanning and dependency updates before accepting external contributions.

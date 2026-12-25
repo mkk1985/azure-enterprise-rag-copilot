@@ -1,0 +1,4 @@
+# Reproducible RAG evaluations
+Run `python -m evals.run` from repository root. Every labeled case must pass; a citation from an unauthorized document fails the release gate. The JSON report includes expected and actual status, citations, required-citation coverage and authorization violations. The fixture covers authorized retrieval, cross-role denial, no-evidence abstention, graph boundary enforcement, prompt override phrases and credential-shaped input.
+
+This is a deterministic synthetic regression suite, not a live model-quality benchmark. For Azure deployment add representative data with approval, retrieval Recall@k, independently labeled relevance and groundedness, prompt-injection red teaming, negative authorization tests, model-version comparison, p95 latency and token/cost measurements. Do not infer production accuracy from the offline metrics.

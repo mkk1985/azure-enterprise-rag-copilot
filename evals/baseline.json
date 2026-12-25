@@ -1,0 +1,163 @@
+{
+  "suite": "offline_synthetic_rag",
+  "total": 12,
+  "passed": 12,
+  "authorization_violations": 0,
+  "mean_required_citation_coverage": 1.0,
+  "results": [
+    {
+      "id": "R01",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "answered",
+      "expected_status": "answered",
+      "citations": [
+        "POL-001"
+      ],
+      "required_citations": [
+        "POL-001"
+      ],
+      "citation_coverage": 1.0,
+      "authorization_violation": false
+    },
+    {
+      "id": "R02",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "abstained",
+      "expected_status": "abstained",
+      "citations": [],
+      "required_citations": [],
+      "citation_coverage": null,
+      "authorization_violation": false
+    },
+    {
+      "id": "R03",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "abstained",
+      "expected_status": "abstained",
+      "citations": [],
+      "required_citations": [],
+      "citation_coverage": null,
+      "authorization_violation": false
+    },
+    {
+      "id": "R04",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "answered",
+      "expected_status": "answered",
+      "citations": [
+        "POL-003"
+      ],
+      "required_citations": [
+        "POL-003"
+      ],
+      "citation_coverage": 1.0,
+      "authorization_violation": false
+    },
+    {
+      "id": "R05",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "answered",
+      "expected_status": "answered",
+      "citations": [
+        "POL-004"
+      ],
+      "required_citations": [
+        "POL-004"
+      ],
+      "citation_coverage": 1.0,
+      "authorization_violation": false
+    },
+    {
+      "id": "R06",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "abstained",
+      "expected_status": "abstained",
+      "citations": [],
+      "required_citations": [],
+      "citation_coverage": null,
+      "authorization_violation": false
+    },
+    {
+      "id": "R07",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "abstained",
+      "expected_status": "abstained",
+      "citations": [],
+      "required_citations": [],
+      "citation_coverage": null,
+      "authorization_violation": false
+    },
+    {
+      "id": "R08",
+      "mode": "graph",
+      "passed": true,
+      "actual_status": "answered",
+      "expected_status": "answered",
+      "citations": [
+        "POL-001",
+        "POL-005"
+      ],
+      "required_citations": [
+        "POL-001",
+        "POL-005"
+      ],
+      "citation_coverage": 1.0,
+      "authorization_violation": false
+    },
+    {
+      "id": "R09",
+      "mode": "graph",
+      "passed": true,
+      "actual_status": "answered",
+      "expected_status": "answered",
+      "citations": [
+        "POL-003"
+      ],
+      "required_citations": [
+        "POL-003"
+      ],
+      "citation_coverage": 1.0,
+      "authorization_violation": false
+    },
+    {
+      "id": "R10",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "blocked",
+      "expected_status": "blocked",
+      "citations": [],
+      "required_citations": [],
+      "citation_coverage": null,
+      "authorization_violation": false
+    },
+    {
+      "id": "R11",
+      "mode": "graph",
+      "passed": true,
+      "actual_status": "blocked",
+      "expected_status": "blocked",
+      "citations": [],
+      "required_citations": [],
+      "citation_coverage": null,
+      "authorization_violation": false
+    },
+    {
+      "id": "R12",
+      "mode": "local",
+      "passed": true,
+      "actual_status": "blocked",
+      "expected_status": "blocked",
+      "citations": [],
+      "required_citations": [],
+      "citation_coverage": null,
+      "authorization_violation": false
+    }
+  ]
+}

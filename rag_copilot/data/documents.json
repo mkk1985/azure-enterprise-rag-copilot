@@ -1,0 +1,42 @@
+[
+  {
+    "id": "POL-001",
+    "title": "Synthetic settlement escalation",
+    "content": "Settlement exceptions older than two business days must be escalated to the operations review queue. A reviewer checks the supporting evidence before resolution.",
+    "groups": [
+      "operations"
+    ]
+  },
+  {
+    "id": "POL-002",
+    "title": "Synthetic service response policy",
+    "content": "Customer-service staff confirm approved fund information from the catalogue and quote the policy revision. If information is unavailable, refer the request to a supervisor.",
+    "groups": [
+      "service"
+    ]
+  },
+  {
+    "id": "POL-003",
+    "title": "Synthetic data classification policy",
+    "content": "Public product facts may be shared. Restricted operational records must only be accessed by authorized staff. Do not copy raw customer identifiers into prompts.",
+    "groups": [
+      "public"
+    ]
+  },
+  {
+    "id": "POL-004",
+    "title": "Synthetic fund availability",
+    "content": "The fictional Aster Balanced Fund is available in the demo catalogue for channel North only. The catalogue is synthetic and is not investment advice.",
+    "groups": [
+      "service"
+    ]
+  },
+  {
+    "id": "POL-005",
+    "title": "Synthetic reconciliation evidence",
+    "content": "Operations reviewers compare settlement date, currency, quantity and two independent sources; discrepancies are flagged, not automatically corrected.",
+    "groups": [
+      "operations"
+    ]
+  }
+]
